@@ -1,0 +1,34 @@
+html{
+    text-align: center;
+}
+
+#ll{
+    background-color:rgba(0, 183, 255, 0.712);
+    width: 100%;
+    height: 30vh;
+}
+
+#lw{
+    background-color: white;
+    width: 100%;
+    height: 30vh;
+    padding: 5px;
+}
+
+#ld{
+    background-color: rgba(0, 183, 255, 0.712);
+    width: 100%;
+    height: 30vh;
+}
+
+#all{
+    
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 20px 10px rgb(0, 0, 0)
+}
+
+h1{
+    font-style: italic;
+    color: dodgerblue;
+}
